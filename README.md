@@ -25,7 +25,7 @@ A simple Django REST API for managing coffee orders. Built with Django, Django R
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/your-username/coffeeshop.git
+git clone https://github.com/saqiba123/coffeeshop-crud-api-django.git
 cd coffeeshop
 python -m venv venv
 venv\Scripts\activate  # or source venv/bin/activate on mac/linux
