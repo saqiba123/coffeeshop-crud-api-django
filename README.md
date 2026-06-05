@@ -4,6 +4,12 @@ A simple Django REST API for managing coffee orders. Built with Django, Django R
 
 ---
 
+## ☁️ Welcome to Cloud Mode
+
+This project is ready to run in a hosted/cloud environment. Configure environment variables (as needed by your deployment), apply migrations, and start the server—then use the Swagger UI and ReDoc pages to explore and test the API.
+
+---
+
 ## 🚀 Features
 
 - Create, read, update, delete coffee orders
@@ -33,3 +39,4 @@ pip install -r requirements.txt
 python manage.py migrate
 python manage.py createsuperuser  # optional
 python manage.py runserver
+```
