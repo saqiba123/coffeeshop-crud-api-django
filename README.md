@@ -2,6 +2,8 @@
 
 A simple Django REST API for managing coffee orders. Built with Django, Django REST Framework, and Swagger (drf-spectacular) for API documentation.
 
+> Note: we are testing cloud mode
+
 ---
 
 ## 🚀 Features
