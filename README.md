@@ -45,7 +45,12 @@ venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-Note: The `requirements.txt` in this repository appears to be encoded with Windows line endings and may be stored in a UTF-16-like encoding. If `pip` fails to parse it in your environment, convert it to UTF-8 (e.g., using your editor) and re-run the install.
+Note: `requirements.txt` has been normalized to a standard UTF-8 text format. If you have a stale local copy from before this change and `pip` fails to parse it in your environment, re-pull the repository or re-save the file as UTF-8 and re-run the install.
+
+#### Dependency update notes
+
+- Python/Django dependency pins were refreshed for compatibility with Python 3.12 and Django 5.2.x.
+- React frontend dependency updates could not be applied in this workspace because no `package.json` / JS lockfile was found. Follow-up: ensure the React frontend source (including `package.json`) is present in this repo/workspace, then run `npm install` (and commit the resulting lockfile changes).
 
 ### 3) Run migrations
 
